@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №5 — Тірський Данило, ІО-45, варіант 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <section class="panel form-panel">
+      <h2>Форма перевірки даних (Варіант 4)</h2>
+      <form id="data-form" novalidate>
+        <div class="field-row" data-field="idcard">
+          <label for="idcard">ID-card (ТТ №ЧЧЧЧЧЧ):</label>
+          <input type="text" id="idcard" name="idcard" placeholder="АВ №123456">
+          <small class="hint">Формат: 2 літери, « №» та 6 цифр</small>
+        </div>
+
+        <div class="field-row" data-field="faculty">
+          <label for="faculty">Факультет (ТТТТ):</label>
+          <input type="text" id="faculty" name="faculty" placeholder="ФІОТ">
+          <small class="hint">Формат: 4 літери</small>
+        </div>
+
+        <div class="field-row" data-field="birthdate">
+          <label for="birthdate">Дата народж. (ЧЧ.ЧЧ.ЧЧЧЧ):</label>
+          <input type="text" id="birthdate" name="birthdate" placeholder="15.04.2005">
+          <small class="hint">Формат: ДД.ММ.РРРР</small>
+        </div>
+
+        <div class="field-row" data-field="address">
+          <label for="address">Адреса (м. ЧЧЧЧЧЧ):</label>
+          <input type="text" id="address" name="address" placeholder="м. Київ">
+          <small class="hint">Формат: «м. » та 6 літер</small>
+        </div>
+
+        <button type="submit" id="submit-btn">Перевірити</button>
+      </form>
+
+      <div id="result-box" class="result-box" hidden>
+        <h3>Введені дані</h3>
+        <ul id="result-list"></ul>
+      </div>
+    </section>
+
+    <section class="panel table-panel">
+      <h2>Таблиця 6×6 (клітинка варіанта: 4)</h2>
+      <div class="palette-bar">
+        <label for="color-picker">Колір з палітри:</label>
+        <input type="color" id="color-picker" value="#e53935">
+      </div>
+      <div id="grid-container"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

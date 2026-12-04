@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+}
+
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.panel {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.field-row {
+  margin-bottom: 14px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.field-row label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.field-row input {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+}
+
+.field-row .hint {
+  display: block;
+  margin-top: 4px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.field-row.error {
+  background-color: #fee2e2;
+  border-color: #dc2626;
+}
+
+.field-row.error input {
+  border-color: #dc2626;
+}
+
+button[type="submit"] {
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: bold;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: #1d4ed8;
+}
+
+.result-box {
+  margin-top: 18px;
+  padding: 12px 14px;
+  background-color: #ecfdf5;
+  border: 1px solid #10b981;
+  border-radius: 6px;
+}
+
+.result-box h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.result-box ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.palette-bar {
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+table.grid-6x6 {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 420px;
+}
+
+table.grid-6x6 td {
+  width: 16.66%;
+  height: 60px;
+  text-align: center;
+  vertical-align: middle;
+  border: 1px solid #374151;
+  font-weight: bold;
+  user-select: none;
+  transition: background-color 0.15s ease;
+}
