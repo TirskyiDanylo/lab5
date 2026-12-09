@@ -1,9 +1,13 @@
-// Завдання 1: Валідація форми регулярними виразами (Варіант 4 -> рядки 5, 6, 7, 8 таблиці 2)
+// Завдання 1: Валідація форми регулярними виразами (Варіант 4 -> рядки 1, 5, 6, 7, 8 таблиці 2)
 const form = document.getElementById("data-form");
 const resultBox = document.getElementById("result-box");
 const resultList = document.getElementById("result-list");
 
 const validators = {
+  pib: {
+    label: "ПІБ",
+    regex: /^[А-ЯІЇЄҐ][а-яіїєґ'’]+\s[А-ЯІЇЄҐ]\.\s?[А-ЯІЇЄҐ]\.$/
+  },
   idcard: {
     label: "ID-card",
     regex: /^[А-ЯІЇЄҐA-Z]{2}\s№\d{6}$/
@@ -18,7 +22,7 @@ const validators = {
   },
   address: {
     label: "Адреса",
-    regex: /^м\.\s[А-ЯІЇЄҐA-Zа-яіїєґa-z]{6}$/
+    regex: /^м\.\s\d{6}$/
   }
 };
 

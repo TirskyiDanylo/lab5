@@ -3,14 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Лабораторна робота №5 — Тірський Данило, ІО-45, варіант 4</title>
+  <title>Тірський Данило Станіславович, ІО-45, ЛР №5, варіант 4</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <h1 class="page-title">Лабораторна робота №5 — Тірський Данило, ІО-45</h1>
   <div class="wrapper">
     <section class="panel form-panel">
       <h2>Форма перевірки даних (Варіант 4)</h2>
       <form id="data-form" novalidate>
+        <div class="field-row" data-field="pib">
+          <label for="pib">ПІБ (ТТТТТТ Т.Т.):</label>
+          <input type="text" id="pib" name="pib" placeholder="Тірський Д.С.">
+          <small class="hint">Формат: прізвище, пробіл та ініціали з крапками</small>
+        </div>
+
         <div class="field-row" data-field="idcard">
           <label for="idcard">ID-card (ТТ №ЧЧЧЧЧЧ):</label>
           <input type="text" id="idcard" name="idcard" placeholder="АВ №123456">
@@ -31,8 +39,8 @@
 
         <div class="field-row" data-field="address">
           <label for="address">Адреса (м. ЧЧЧЧЧЧ):</label>
-          <input type="text" id="address" name="address" placeholder="м. Київ">
-          <small class="hint">Формат: «м. » та 6 літер</small>
+          <input type="text" id="address" name="address" placeholder="м. 123456">
+          <small class="hint">Формат: «м. » та 6 цифр (Ч — число, табл. 2)</small>
         </div>
 
         <button type="submit" id="submit-btn">Перевірити</button>
